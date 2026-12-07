@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irakli Giorgadze — Fine-Art &amp; Editorial Photography</title>
+  <meta name="description" content="Irakli Giorgadze: fine-art and editorial black-and-white photography. Exploring shadow, human permanence, and quiet tension in monochrome.">
+  <meta name="theme-color" content="#080808">
+  <link rel="canonical" href="https://irakligiorgadze.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://irakligiorgadze.com/">
+  <meta property="og:title" content="Irakli Giorgadze — Photography">
+  <meta property="og:description" content="Exploring shadow, human permanence, and quiet tension in monochrome.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='26' letter-spacing='2' text-anchor='middle' fill='%23F2F2F0'%3EIG%3C/text%3E%3C/svg%3E">
+
+  <!-- Colour mode is set before first paint so the page never flashes. Dark is the house default. -->
+  <script>
+    (function () {
+      var root = document.documentElement, mode = 'dark';
+      try { if (localStorage.getItem('ig-mode') === 'light') mode = 'light'; } catch (e) {}
+      root.setAttribute('data-mode', mode);
+      root.className += ' js';
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tailwind CSS (Play CDN, v4). Theme tokens map to the CSS variables in style.css. -->
+  <style type="text/tailwindcss">
+    @theme inline {
+      --color-bg: var(--bg);
+      --color-surface: var(--surface);
+      --color-ink: var(--ink);
+      --color-muted: var(--muted);
+      --color-line: var(--line);
+      --font-display: var(--f-display);
+      --font-sans: var(--f-sans);
+      --font-mono: var(--f-mono);
+      --ease-gallery: cubic-bezier(0.16, 1, 0.3, 1);
+      --tracking-nav: 0.15em;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body class="bg-bg text-ink font-sans antialiased">
+  <a href="#works" class="skip-link">Skip to selected works</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-scrolled="false">
+    <div class="mx-auto flex h-full max-w-[1440px] items-center justify-between px-[var(--gutter)]" data-tw-probe>
+      <a href="#top" class="logotype" data-scroll-link>Irakli Giorgadze</a>
+
+      <nav class="hidden items-center gap-10 md:flex" aria-label="Primary">
+        <a href="#works" class="nav-link" data-scroll-link>Selected Works</a>
+        <a href="#about" class="nav-link" data-scroll-link>About</a>
+        <div class="mode-toggle" role="group" aria-label="Colour mode">
+          <button type="button" data-set-mode="dark" aria-pressed="true">Dark</button><span class="mode-sep" aria-hidden="true">/</span><button type="button" data-set-mode="light" aria-pressed="false">Light</button>
+        </div>
+      </nav>
+
+      <button type="button" class="menu-btn md:hidden" data-menu-open aria-expanded="false" aria-controls="menu">
+        <span class="menu-btn-lines" aria-hidden="true"></span>Menu
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE OVERLAY MENU ============ -->
+  <div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Menu" data-open="false" hidden>
+    <div class="flex h-[var(--header-h)] items-center justify-between px-[var(--gutter)]">
+      <span class="logotype">Irakli Giorgadze</span>
+      <button type="button" class="menu-close" data-menu-close>Close</button>
+    </div>
+    <nav class="menu-nav" aria-label="Mobile">
+      <a href="#works" data-scroll-link data-menu-link><span class="menu-num">01</span>Selected Works</a>
+      <a href="#about" data-scroll-link data-menu-link><span class="menu-num">02</span>About</a>
+    </nav>
+    <div class="menu-foot">
+      <div class="mode-toggle" role="group" aria-label="Colour mode">
+        <button type="button" data-set-mode="dark" aria-pressed="true">Dark</button><span class="mode-sep" aria-hidden="true">/</span><button type="button" data-set-mode="light" aria-pressed="false">Light</button>
+      </div>
+      <!-- Replace with your Instagram profile URL -->
+      <a href="https://www.instagram.com/" class="nav-link" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title" data-revealed="false">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-name font-display">
+            <span class="reveal block" style="--d: 120ms">Irakli</span>
+            <span class="reveal block pl-[0.62em]" style="--d: 240ms">Giorgadze</span>
+          </h1>
+          <p class="hero-statement reveal" style="--d: 520ms">Exploring shadow, human permanence, and quiet tension in monochrome.</p>
+          <a href="#works" class="scroll-cue reveal" style="--d: 900ms" data-scroll-link aria-label="Scroll to selected works">
+            <span class="cue-line" aria-hidden="true"></span>
+            <span class="cue-label">Scroll</span>
+          </a>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=max&amp;q=80&amp;w=1600"
+              srcset="https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=max&amp;q=80&amp;w=800 800w,
+                      https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=max&amp;q=80&amp;w=1200 1200w,
+                      https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=max&amp;q=80&amp;w=1600 1600w,
+                      https://images.unsplash.com/photo-1533594285052-5a88351dab21?auto=format&amp;fit=max&amp;q=80&amp;w=2200 2200w"
+              sizes="(min-width: 768px) 62vw, 100vw"
+              width="1600" height="1200"
+              alt="A woman in a slip dress sits in a slanting band of window light, her shadow stretched across the floor"
+              fetchpriority="high" decoding="async" data-fade>
+          </div>
+          <figcaption class="plate-label reveal" style="--d: 700ms">
+            <span>Plate 00 — Dancing in the Shadows · São&nbsp;Paulo</span>
+            <!-- Demo image credit: remove when you use your own photograph -->
+            <a class="credit" href="https://unsplash.com/photos/woman-standing-near-window-j-wHlwUPLDo" target="_blank" rel="noopener noreferrer">Courtesy Fernando Rodrigues / Unsplash</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORKS ============ -->
+    <section id="works" class="works" aria-labelledby="works-title">
+      <div class="mx-auto max-w-[1440px] px-[var(--gutter)]">
+        <div class="works-head flex flex-wrap items-end justify-between gap-x-10 gap-y-6 border-b border-line pb-8">
+          <div>
+            <h2 id="works-title" class="section-title font-display">Selected Works</h2>
+            <p class="mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-muted"><span data-plate-count>12</span> plates · Portraits, documentary, architecture, fine art</p>
+          </div>
+          <div class="switch" role="group" aria-label="Gallery view">
+            <button type="button" class="switch-btn" data-view-btn="exhibition" aria-pressed="true">Exhibition</button>
+            <span class="switch-sep" aria-hidden="true">/</span>
+            <button type="button" class="switch-btn" data-view-btn="sheet" aria-pressed="false">Contact Sheet</button>
+          </div>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All<sup data-count-for="all">12</sup></button>
+          <button type="button" class="filter" data-filter="portraits" aria-pressed="false">Portraits<sup data-count-for="portraits">03</sup></button>
+          <button type="button" class="filter" data-filter="documentary" aria-pressed="false">Documentary<sup data-count-for="documentary">03</sup></button>
+          <button type="button" class="filter" data-filter="architecture" aria-pressed="false">Architecture<sup data-count-for="architecture">03</sup></button>
+          <button type="button" class="filter" data-filter="fine-art" aria-pressed="false">Fine Art<sup data-count-for="fine-art">03</sup></button>
+        </div>
+
+        <div id="gallery" class="gallery" data-view="exhibition" data-busy="false"></div>
+        <noscript><p class="mt-16 font-mono text-[11px] uppercase tracking-[0.12em] text-muted">The gallery needs JavaScript to display.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ MONOGRAPH / ABOUT ============ -->
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="about-grid mx-auto max-w-[1440px] px-[var(--gutter)]">
+        <figure class="about-figure">
+          <div class="about-frame">
+            <!-- Demo portrait: replace with your own, e.g. images/portrait.webp -->
+            <img
+              src="https://images.unsplash.com/photo-1713434638240-8e66a9ecf27c?auto=format&amp;fit=max&amp;q=80&amp;w=1200"
+              srcset="https://images.unsplash.com/photo-1713434638240-8e66a9ecf27c?auto=format&amp;fit=max&amp;q=80&amp;w=900 900w,
+                      https://images.unsplash.com/photo-1713434638240-8e66a9ecf27c?auto=format&amp;fit=max&amp;q=80&amp;w=1400 1400w,
+                      https://images.unsplash.com/photo-1713434638240-8e66a9ecf27c?auto=format&amp;fit=max&amp;q=80&amp;w=2000 2000w"
+              sizes="(min-width: 900px) 52vw, 100vw"
+              width="1400" height="1050"
+              alt="A photographer raising a compact camera to their face on a pale beach"
+              loading="lazy" decoding="async" data-fade>
+          </div>
+          <figcaption class="plate-label">
+            <span>Portrait of the artist</span>
+            <a class="credit" href="https://unsplash.com/photos/a-man-taking-a-picture-of-himself-with-a-camera-FiEXoFprkKg" target="_blank" rel="noopener noreferrer">Courtesy jack atkinson / Unsplash</a>
+          </figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <p class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Monograph</p>
+          <h2 id="about-title" class="section-title font-display mt-5">About</h2>
+
+          <!-- Draft artist statement: edit freely -->
+          <p class="about-lead font-display">Irakli Giorgadze is a fine-art and editorial photographer working exclusively in black and white.</p>
+          <div class="about-body">
+            <p>The work keeps returning to the same questions: what endures in a face shaped by time, how a figure holds its ground inside a slab of light, why some buildings seem to hold their breath. Without colour, only form, gesture and shadow remain, and the viewer is asked to slow down.</p>
+            <p>Portraiture, documentary observation and studies of built space sit side by side here, joined by one concern: the quiet tension between presence and disappearance.</p>
+          </div>
+
+          <!-- SAMPLE ENTRIES: replace with your real exhibitions and publications before launch -->
+          <div class="records">
+            <div>
+              <h3 class="records-title">Selected Exhibitions</h3>
+              <ol class="record">
+                <li><span class="yr">2026</span><span class="ttl">Quiet Tension</span><span class="kind">Solo exhibition</span></li>
+                <li><span class="yr">2025</span><span class="ttl">Shadow Studies</span><span class="kind">Group exhibition</span></li>
+                <li><span class="yr">2024</span><span class="ttl">Human Permanence</span><span class="kind">Solo exhibition</span></li>
+                <li><span class="yr">2023</span><span class="ttl">New Monochrome</span><span class="kind">Group exhibition</span></li>
+              </ol>
+            </div>
+            <div>
+              <h3 class="records-title">Publications</h3>
+              <ol class="record">
+                <li><span class="yr">2025</span><span class="ttl">Quiet Tension</span><span class="kind">Monograph, 96 plates</span></li>
+                <li><span class="yr">2024</span><span class="ttl">The Light That Remains</span><span class="kind">Editorial portfolio</span></li>
+                <li><span class="yr">2023</span><span class="ttl">Shadow Studies</span><span class="kind">Limited-edition zine</span></li>
+              </ol>
+            </div>
+          </div>
+          <p class="sample-note">Sample entries. Replace with your own exhibitions and publications before launch.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-row mx-auto max-w-[1440px] px-[var(--gutter)]">
+      <span>© 2026 Irakli Giorgadze</span>
+      <!-- Replace with your Instagram profile URL -->
+      <a href="https://www.instagram.com/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      <a href="#top" class="footer-link" data-scroll-link>Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ============ DARKROOM LIGHTBOX ============ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" data-open="false" hidden>
+    <div class="lb-top">
+      <p class="lb-plate" id="lb-plate">Plate 01</p>
+      <p class="lb-count" aria-live="polite"><span id="lb-index">01</span><span class="lb-slash"> / </span><span id="lb-total">12</span></p>
+      <button type="button" class="lb-btn lb-close" data-lb-close>Close <span aria-hidden="true">✕</span></button>
+    </div>
+
+    <div class="lb-stage" data-lb-stage>
+      <img class="lb-img" id="lb-img" alt="" decoding="async">
+    </div>
+
+    <div class="lb-bottom">
+      <div class="lb-meta">
+        <h2 class="lb-title" id="lb-title">Title</h2>
+        <p class="lb-details" id="lb-details"></p>
+        <p class="lb-credit" id="lb-credit"></p>
+      </div>
+      <div class="lb-nav">
+        <button type="button" class="lb-btn" data-lb-prev><span aria-hidden="true">←</span> Prev</button>
+        <button type="button" class="lb-btn" data-lb-next>Next <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
